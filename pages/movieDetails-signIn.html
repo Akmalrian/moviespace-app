@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieSpace - Movie Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <style>body { font-family: 'Roboto', sans-serif; background-color: #121212; }</style>
+</head>
+<body class="text-white bg-gray-700">
+    <header>
+        <div class="flex justify-between items-center px-32 py-4 max-md:px-4">
+            <div class="flex items-center">
+                <img src="../assets/logo-moviespace.svg" alt="icon moviespace">
+                <h1 class="ml-2 text-blue-400 font-outfit text-sm">MOVIESPACE</h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="index-signIn.html"><p class="text-white m-2 font-roboto text-sm hover:cursor-pointer hover:text-blue-500">ALL FILMS</p></a>
+                <p class="text-white m-2 font-roboto text-sm">MY WATCHLISTS</p>
+                <img src="../assets/mat-avatar.svg" alt="icon profile photo">
+                <a href="../index.html"><button class="bg-red-600 hover:bg-red-700 rounded-full w-20 h-8 m-2 text-sm font-roboto text-white">LOGOUT</button></a>
+            </div>
+        </div>
+        <div class="border border-blue-400"></div>
+    </header>
+    <div class="max-w-6xl mx-auto py-12 px-6">
+        <nav class="text-blue-400 text-sm mb-8">All Films &nbsp; / &nbsp; <span id="breadcrumb-title">Loading...</span></nav>
+        <div class="flex flex-col md:flex-row gap-12" id="movie-container">
+            <p class="text-gray-400">Loading data dari API...</p>
+        </div>
+    </div>
+    <script src="../script/movieDetails.js"></script>
+</body>
+</html>
